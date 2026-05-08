@@ -1,0 +1,142 @@
+header {
+  background-color: rgb(27, 22, 22);
+  color: white;
+  text-align: center;
+  padding: 1em;
+  width: 100%;
+  height: 350px;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(27, 22, 22);
+}
+header .logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+header .menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background-color: black;
+  border-style: groove;
+  border-color: grey;
+  height: auto;
+}
+.menu button {
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  width: 100px;
+  height: 40px;
+  cursor: pointer;
+}
+.menu button:hover {
+  background-color: #18191d;
+  border-top: #000000;
+  border-top: groove;
+  border-left: #18191d;
+  border-right: #18191d;
+}
+header img {
+  width: 20%;
+  height: auto;
+  margin: 20px;
+  border-radius: 100%;
+}
+
+#mon1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px 60px;
+}
+#mon1 div {
+  width: 50%;
+  padding: 20px;
+  color: white;
+  justify-content: center;
+  align-content: center;
+}
+#mon2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px 60px;
+}
+#mon2 div {
+  width: 50%;
+  padding: 20px;
+  color: white;
+  justify-content: center;
+  align-content: center;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(37, 31, 31);
+  color: white;
+  border-top: groove;
+  border-color: yellow;
+}
+.lienhe {
+  list-style: none;
+}
+.css-slider {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  overflow: hidden;
+  display: flex;
+}
+input[type="radio"] {
+  display: none;
+}
+.slides {
+  display: flex;
+  width: 300%;
+  transition: transform 0.5s ease-in-out;
+}
+.slide-item {
+  width: 33.33%;
+}
+.navigation {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.navigation .bar {
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+}
+#s1:checked ~ .slides {
+  transform: translateX(0);
+}
+#s2:checked ~ .slides {
+  transform: translateX(-33.33%);
+}
+#s3:checked ~ .slides {
+  transform: translateX(-66.66%);
+}
+#s1:checked ~ .navigation label[for="s1"],
+#s2:checked ~ .navigation label[for="s2"],
+#s3:checked ~ .navigation label[for="s3"] {
+  background-color: rgba(255, 255, 255, 1);
+  border-color: rgba(255, 255, 255, 1);
+}
